@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "C:/Workspace/CubeMX/MultiProj",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json"
+}

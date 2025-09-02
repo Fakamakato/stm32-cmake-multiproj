@@ -1,0 +1,25 @@
+{
+    "configurations": [
+        {
+            "name": "vscode_stm32_c_cpp_properties_Windows",
+            "compilerPath": "C:/WorkSoft/10-2020-q4-major/bin/arm-none-eabi-gcc", 
+            "includePath": [
+            ],
+            "defines": [
+                "STM32F40x",
+                "USE_HAL_DRIVER"
+            ],
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-arm",
+            "configurationProvider": "ms-vscode.makefile-tools",
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/**"
+                ],
+                "limitSymbolsToIncludedHeaders": true,
+                "databaseFilename": ""}
+        }
+    ],
+    "version": 4
+}

@@ -1,0 +1,5 @@
+.vscode/*.json
+build/
+stm32_cmake/
+PrjA/build/
+PrjB/build/
